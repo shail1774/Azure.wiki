@@ -1,0 +1,125 @@
+== What is reservation?
+
+Reservation let you commit to use service on Azure and get great discounts. In return let you bring cost down and get predictable month or month spend.
+
+Azure Reservations help you save money by committing to one-year or three-year plans for multiple products. Committing allows you to get a discount on the resources you use. Reservations can significantly reduce your resource costs by up to 72% from pay-as-you-go prices. Reservations provide a billing discount and don't affect the runtime state of your resources. After you purchase a reservation, the discount automatically applies to matching resources.
+
+•	Reservation is flexible
+•	You can purchase one or three years. 
+•	You can purchase upfront or monthly.
+•	They automatically apply to your resources; you don’t need to shut down or tag your resources to a reservation.
+•	Reservation will automatically apply to matching resource. They apply to all sizes and instant size.
+•	You can exchange or counsel if you need change.
+•	You can apply to resource group or a subscription or billing group or billing profile.
+
+You can choose to centralize purchases so only your billing admins or purchaser can purchase reservation
+
+== Why buy a reservation?
+
+Azure Reservations help you save money by committing to one-year or three-year plans for multiple products. Committing allows you to get a discount on the resources you use. Reservations can significantly reduce your resource costs by up to 72% from pay-as-you-go prices. 
+Reservations provide a billing discount and don't affect the runtime state of your resources. After you purchase a reservation, the discount automatically applies to matching resources.
+
+=== Available for
+
+•	Reserved Virtual Machine Instance - A reservation only covers the virtual machine and cloud services compute costs. It doesn't cover additional software, Windows, networking, or storage charges.
+•	Azure Storage reserved capacity - A reservation covers storage capacity for standard storage accounts for Blob storage or Azure Data Lake Gen2 storage. The reservation doesn't cover bandwidth or transaction rates.
+•	Azure Cosmos DB reserved capacity - A reservation covers throughput provisioned for your resources. It doesn't cover the storage and networking charges.
+•	Azure Data Factory data flows - A reservation covers integration runtime cost for the compute type and number of cores that you buy.
+•	SQL Database reserved vCore - Covers both SQL Managed Instance and SQL Database Elastic Pool/single database. Only the compute costs are included with a reservation. The SQL license is billed separately.
+•	Azure Synapse Analytics - A reservation covers cDWU usage. It doesn't cover storage or networking charges associated with the Azure Synapse Analytics usage.
+•	Azure Databricks - A reservation covers only the DBU usage. Other charges, such as compute, storage, and networking, are applied separately.
+•	App Service stamp fee - A reservation covers stamp usage. It doesn't apply to workers, so any other resources associated with the stamp are charged separately.
+•	Azure Database for MySQL - Only the compute costs are included with a reservation. A reservation doesn't cover software, networking, or storage charges associated with the MySQL Database server.
+•	Azure Database for PostgreSQL - Only the compute costs are included with a reservation. A reservation doesn't cover software, networking, or storage charges associated with the PostgreSQL Database servers.
+•	Azure Database for MariaDB - Only the compute costs are included with a reservation. A reservation doesn't cover software, networking, or storage charges associated with the MariaDB Database server.
+•	Azure Data Explorer - A reservation covers the markup charges. A reservation doesn't apply to compute, networking, or storage charges associated with the clusters.
+•	Azure Cache for Redis - Only the compute costs are included with a reservation. A reservation doesn't cover networking or storage charges associated with the Redis cache instances.
+•	Azure Dedicated Host - Only the compute costs are included with the Dedicated host.
+•	Azure Disk Storage reservations - A reservation only covers premium SSDs of P30 size or greater. It doesn't cover any other disk types or sizes smaller than P30.
+
+== How to get reservation prices and on-demand rates
+
+•	Use Azure Calculator – To see price that are applicable to you.
+•	Use Pricing API – Use Azure Retail Prices REST API to get on-demand and reservation rates for all products.
+
+== Reservation Recommendation
+
+•	Calculated by analyzing your usage pattern and prices to maximize your saving.
+•	Azure recommends the quantity that provide most saving
+
+== How to get recommendation
+
+•	Reservation purchase experience
+•	Azure advisor
+•	API’s
+•	Cost mgmt. power BI App
+
+== Recommendation Details
+
+•	See the hourly usage pattern and how your savings change with different quantity
+•	Usage pattern over last 7,15,30 days
+•	Save your most money, use your usage data and pricing to calculate recommendation
+
+== Scoping option for reservation
+
+3 recommended scoping option
+
+Shared scope – Reservation benefits applies to all subscription, maximize utilization and savings
+Single subscription – Apply to only a single subscription, best option when reservation is purchased for a single subscription owner
+Resource group scope – Apply to only a resource group, use this when reservation is purchased for a resource group.
+
+You can anytime change it after you have purchased reservation from shared to single subscription.
+
+== Control & permission
+
+=== Control – 
+•	Your billing administrator can restict reservation purchase to themselves by turning off reservation purchase from Azure portal
+•	Other subscription owner from organization cannot purchase and only billing users can purchase.
+
+=== Purchase Permission
+
+•	Billing admins can purchase reservation for any scope or subscription
+•	User who aren’t billing admins can purchase reservations if they have owner or reservation purchaser permission on a subscription and if the billing admin has enabled purchase.
+
+== Who can manage reservations?
+
+•	Billing admins can manage all reservation from azure cost management
+•	User who aren’t billing admin need to be added to reservations explicitly if they are to manage them otherwise only purchaser and account administrator have access to reservation.
+
+
+== Reservation Report
+
+•	It is available to you after you purchase the reservation
+•	You can see utilization of the reservation how it’s trending what’s current utilization in percentage.
+•	You can view the charge back show back report which show you Doller amount of usage by reservation at individual resource.
+•	Use amortized reports to see which resource used how many dollars worth reservation.
+•	View reservation transaction to see purchase amounts.
+
+== How you can see reservation cost in cost management report.
+
+•	Actual cost – show by default usage that get reserve instance charges will see zero cost.
+•	Amortized cost – If you want to know which resource used reserved instance and for how many dollars or your currency you want to go to amortized cost.
+•	You can also get unused reservation details also in Amortized cost.
+
+== If you want to change 
+
+What option you have after purchased reservation.
+
+== You can exchange your reservation
+
+•	Exchange compute reservation for another compute reservation. Exa:- SQL reservation for another SQL reservation etc.
+Change term, region, sku, family or billing option when you exchange.
+•	Exchanges prorate and cancel existing reservation and a new reservation is created with its own term; no cancellation fees apply when exchanging
+•	Total value of new reservation should be at least equal to what’s returned.
+
+== Change Scope
+
+•	You can change scope of reservation after purchase, this doesn’t change your reservation term just change where it applies.
+•	Expanding scope can potentially increase utilization if you have matching VM’s in other subscription.
+•	You can also split on existing reservation and apply it to different subscription to increase utilization.
+
+== Cancel
+
+•	Cancel if you don’t need it any more.
+•	Can cancel only a total of 50k USD in a 12 month rolling window.
+•	Expect 12% cancellation fees.
