@@ -1,3 +1,5 @@
+= Azure Reservation
+
 == What is reservation?
 
 Reservation let you commit to use service on Azure and get great discounts. In return let you bring cost down and get predictable month or month spend.
