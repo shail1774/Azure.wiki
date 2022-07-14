@@ -24,19 +24,33 @@ Reservations provide a billing discount and don't affect the runtime state of yo
 === Available for
 
 •	Reserved Virtual Machine Instance - A reservation only covers the virtual machine and cloud services compute costs. It doesn't cover additional software, Windows, networking, or storage charges.
+
 •	Azure Storage reserved capacity - A reservation covers storage capacity for standard storage accounts for Blob storage or Azure Data Lake Gen2 storage. The reservation doesn't cover bandwidth or transaction rates.
+
 •	Azure Cosmos DB reserved capacity - A reservation covers throughput provisioned for your resources. It doesn't cover the storage and networking charges.
+
 •	Azure Data Factory data flows - A reservation covers integration runtime cost for the compute type and number of cores that you buy.
+
 •	SQL Database reserved vCore - Covers both SQL Managed Instance and SQL Database Elastic Pool/single database. Only the compute costs are included with a reservation. The SQL license is billed separately.
+
 •	Azure Synapse Analytics - A reservation covers cDWU usage. It doesn't cover storage or networking charges associated with the Azure Synapse Analytics usage.
+
 •	Azure Databricks - A reservation covers only the DBU usage. Other charges, such as compute, storage, and networking, are applied separately.
+
 •	App Service stamp fee - A reservation covers stamp usage. It doesn't apply to workers, so any other resources associated with the stamp are charged separately.
+
 •	Azure Database for MySQL - Only the compute costs are included with a reservation. A reservation doesn't cover software, networking, or storage charges associated with the MySQL Database server.
+
 •	Azure Database for PostgreSQL - Only the compute costs are included with a reservation. A reservation doesn't cover software, networking, or storage charges associated with the PostgreSQL Database servers.
+
 •	Azure Database for MariaDB - Only the compute costs are included with a reservation. A reservation doesn't cover software, networking, or storage charges associated with the MariaDB Database server.
+
 •	Azure Data Explorer - A reservation covers the markup charges. A reservation doesn't apply to compute, networking, or storage charges associated with the clusters.
+
 •	Azure Cache for Redis - Only the compute costs are included with a reservation. A reservation doesn't cover networking or storage charges associated with the Redis cache instances.
+
 •	Azure Dedicated Host - Only the compute costs are included with the Dedicated host.
+
 •	Azure Disk Storage reservations - A reservation only covers premium SSDs of P30 size or greater. It doesn't cover any other disk types or sizes smaller than P30.
 
 == How to get reservation prices and on-demand rates
