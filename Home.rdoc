@@ -6,13 +6,14 @@ Reservation let you commit to use service on Azure and get great discounts. In r
 
 Azure Reservations help you save money by committing to one-year or three-year plans for multiple products. Committing allows you to get a discount on the resources you use. Reservations can significantly reduce your resource costs by up to 72% from pay-as-you-go prices. Reservations provide a billing discount and don't affect the runtime state of your resources. After you purchase a reservation, the discount automatically applies to matching resources.
 
-•	Reservation is flexible
-•	You can purchase one or three years. 
-•	You can purchase upfront or monthly.
-•	They automatically apply to your resources; you don’t need to shut down or tag your resources to a reservation.
-•	Reservation will automatically apply to matching resource. They apply to all sizes and instant size.
-•	You can exchange or counsel if you need change.
-•	You can apply to resource group or a subscription or billing group or billing profile.
+* Reservation is flexible
+* You can purchase one or three years. 
+* You can purchase upfront or monthly.
+* They automatically apply to your resources; you don’t need to shut down or tag your resources to a reservation.
+* Reservation will automatically apply to matching resource. They apply to all sizes and instant size.
+* You can exchange or counsel if you need change.
+* You can apply to resource group or a subscription or billing group or billing profile.
+
 
 You can choose to centralize purchases so only your billing admins or purchaser can purchase reservation
 
@@ -55,87 +56,89 @@ Reservations provide a billing discount and don't affect the runtime state of yo
 
 == How to get reservation prices and on-demand rates
 
-•	Use Azure Calculator – To see price that are applicable to you.
-•	Use Pricing API – Use Azure Retail Prices REST API to get on-demand and reservation rates for all products.
+* Use Azure Calculator – To see price that are applicable to you.
+* Use Pricing API – Use Azure Retail Prices REST API to get on-demand and reservation rates for all products.
 
 == Reservation Recommendation
 
-•	Calculated by analyzing your usage pattern and prices to maximize your saving.
-•	Azure recommends the quantity that provide most saving
+* Calculated by analyzing your usage pattern and prices to maximize your saving.
+* Azure recommends the quantity that provide most saving
 
 == How to get recommendation
 
-•	Reservation purchase experience
-•	Azure advisor
-•	API’s
-•	Cost mgmt. power BI App
+* Reservation purchase experience
+* Azure advisor
+* API’s
+* Cost mgmt. power BI App
 
 == Recommendation Details
 
-•	See the hourly usage pattern and how your savings change with different quantity
-•	Usage pattern over last 7,15,30 days
-•	Save your most money, use your usage data and pricing to calculate recommendation
+* See the hourly usage pattern and how your savings change with different quantity
+* Usage pattern over last 7,15,30 days
+* Save your most money, use your usage data and pricing to calculate recommendation
 
 == Scoping option for reservation
 
 3 recommended scoping option
 
-Shared scope – Reservation benefits applies to all subscription, maximize utilization and savings
-Single subscription – Apply to only a single subscription, best option when reservation is purchased for a single subscription owner
-Resource group scope – Apply to only a resource group, use this when reservation is purchased for a resource group.
+* Shared scope – Reservation benefits applies to all subscription, maximize utilization and savings
+* Single subscription – Apply to only a single subscription, best option when reservation is purchased for a single subscription owner
+* Resource group scope – Apply to only a resource group, use this when reservation is purchased for a resource group.
 
 You can anytime change it after you have purchased reservation from shared to single subscription.
 
 == Control & permission
 
 === Control – 
-•	Your billing administrator can restict reservation purchase to themselves by turning off reservation purchase from Azure portal
-•	Other subscription owner from organization cannot purchase and only billing users can purchase.
+
+* Your billing administrator can restict reservation purchase to themselves by turning off reservation purchase from Azure portal
+* Other subscription owner from organization cannot purchase and only billing users can purchase.
 
 === Purchase Permission
 
-•	Billing admins can purchase reservation for any scope or subscription
-•	User who aren’t billing admins can purchase reservations if they have owner or reservation purchaser permission on a subscription and if the billing admin has enabled purchase.
+* Billing admins can purchase reservation for any scope or subscription
+* User who aren’t billing admins can purchase reservations if they have owner or reservation purchaser permission on a subscription and if the billing admin has enabled purchase.
 
 == Who can manage reservations?
 
-•	Billing admins can manage all reservation from azure cost management
-•	User who aren’t billing admin need to be added to reservations explicitly if they are to manage them otherwise only purchaser and account administrator have access to reservation.
+* Billing admins can manage all reservation from azure cost management
+* User who aren’t billing admin need to be added to reservations explicitly if they are to manage them otherwise only purchaser and account administrator have access to reservation.
 
 
 == Reservation Report
 
-•	It is available to you after you purchase the reservation
-•	You can see utilization of the reservation how it’s trending what’s current utilization in percentage.
-•	You can view the charge back show back report which show you Doller amount of usage by reservation at individual resource.
-•	Use amortized reports to see which resource used how many dollars worth reservation.
-•	View reservation transaction to see purchase amounts.
+* It is available to you after you purchase the reservation
+* You can see utilization of the reservation how it’s trending what’s current utilization in percentage.
+* You can view the charge back show back report which show you Doller amount of usage by reservation at individual resource.
+* Use amortized reports to see which resource used how many dollars worth reservation.
+* View reservation transaction to see purchase amounts.
 
 == How you can see reservation cost in cost management report.
 
-•	Actual cost – show by default usage that get reserve instance charges will see zero cost.
-•	Amortized cost – If you want to know which resource used reserved instance and for how many dollars or your currency you want to go to amortized cost.
-•	You can also get unused reservation details also in Amortized cost.
+* Actual cost – show by default usage that get reserve instance charges will see zero cost.
+* Amortized cost – If you want to know which resource used reserved instance and for how many dollars or your currency you want to go to amortized cost.
+
+You can also get unused reservation details also in Amortized cost.
 
 == If you want to change 
 
 What option you have after purchased reservation.
 
-== You can exchange your reservation
+=== You can exchange your reservation
 
-•	Exchange compute reservation for another compute reservation. Exa:- SQL reservation for another SQL reservation etc.
-Change term, region, sku, family or billing option when you exchange.
-•	Exchanges prorate and cancel existing reservation and a new reservation is created with its own term; no cancellation fees apply when exchanging
-•	Total value of new reservation should be at least equal to what’s returned.
+* Exchange compute reservation for another compute reservation. Exa:- SQL reservation for another SQL reservation etc.
+* Change term, region, sku, family or billing option when you exchange.
+* Exchanges prorate and cancel existing reservation and a new reservation is created with its own term; no cancellation fees apply when exchanging
+* Total value of new reservation should be at least equal to what’s returned.
 
-== Change Scope
+=== Change Scope
 
-•	You can change scope of reservation after purchase, this doesn’t change your reservation term just change where it applies.
-•	Expanding scope can potentially increase utilization if you have matching VM’s in other subscription.
-•	You can also split on existing reservation and apply it to different subscription to increase utilization.
+* You can change scope of reservation after purchase, this doesn’t change your reservation term just change where it applies.
+* Expanding scope can potentially increase utilization if you have matching VM’s in other subscription.
+* You can also split on existing reservation and apply it to different subscription to increase utilization.
 
-== Cancel
+=== Cancel
 
-•	Cancel if you don’t need it any more.
-•	Can cancel only a total of 50k USD in a 12 month rolling window.
-•	Expect 12% cancellation fees.
+* Cancel if you don’t need it any more.
+* Can cancel only a total of 50k USD in a 12 month rolling window.
+* Expect 12% cancellation fees.
